@@ -94,3 +94,4 @@ dialog button{color:white;display:block;margin-inline-start:auto;padding:6px 18p
 @media(max-width:380px){.actions{flex-direction:column}.btn{width:100%}.credit{justify-content:center}.caption button{font-size:11px}.tools .github{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 bdi{white-space:nowrap} article p{word-break:normal} .credit a{white-space:nowrap}
+@media(max-width:530px),(min-width:901px) and (max-width:1130px){.credit span{flex-basis:100%}.credit{row-gap:3px}}@media(max-width:365px){.credit{flex-direction:column}.credit i{display:none}}

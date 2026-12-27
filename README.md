@@ -2,9 +2,9 @@
 
 [دانلود فارسی](https://todos125m.github.io/PacsSnap-Releases/) · [English download page](https://todos125m.github.io/PacsSnap-Releases/en.html) · [Releases](https://github.com/todos125m/PacsSnap-Releases/releases)
 
-توسعه‌دهندگان پروژه [علی خرازی](https://github.com/todos125m) و [یونس پوریوسف](https://github.com/younespuri)
+توسعه‌دهندگان پروژه [علی خرازی کلجاهی](https://github.com/todos125m) و [یونس پوریوسف کلجاهی](https://github.com/younespuri)
 
-Developed by [Ali Kharazi](https://github.com/todos125m) and [Younes Pouryousef](https://github.com/younespuri).
+Developed by [Ali Kharazi Kaljahi](https://github.com/todos125m) and [Younes Pouryousef Kaljahi](https://github.com/younespuri).
 
 ![PACS Snap for Windows](assets/layout-en-dark.png)
 
